@@ -5,10 +5,32 @@ La procedura è stata realizzata per soddisfare le esigenze di segreteria di un 
 Consente di gestire l'anagrafica soci, l'equipaggiamento e permette di gestire i gruppi, i partecipanti e gli automezzi per eventi con relativa stampa tessere e attestati.
 
 ## Note tecniche
-E' una procedura client stand-alone con database embedded. Scritta in Java, viene eseguita su qualsiasi sistema su cui sia presente una Java Virtual Machine.
+E' una procedura client stand-alone con database embedded. Scritta in Java, viene eseguita su qualsiasi sistema su cui sia presente una Java Virtual Machine ed è eseguibile 
+su laptop anche poco performante senza accesso alla rete Internet. 
 I report sono forniti in formato sorgente e modificabili direttamente dall'utente con la suite TIBCO JasperSoft.
 
+## Elenco funzionalità
 
+### Menu' principale
+[[img/menu.png]]
 
+### Anagrafica soci 
+[[]]
 
+### Dotazioni/Interventi/Esercitazioni/Specializzazioni
+[[]]
 
+### TODO: Periodi e quote soci
+
+### Reportistica
+[[]]
+
+### Eventi
+[[]]
+
+### Utilità
+
+- Backup e restore dati
+- Esportazione dati soci in formato Excel 
+
+Modificare filottrano in stampa badge

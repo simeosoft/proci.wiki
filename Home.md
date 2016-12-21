@@ -15,7 +15,7 @@ I report sono forniti in formato sorgente e modificabili direttamente dall'utent
 [[img/menu.png]]
 
 ### Anagrafica soci 
-[Anagrafica Soci](ana.md)
+[Anagrafica Soci](ana)
 
 ### Dotazioni/Interventi/Esercitazioni/Specializzazioni
 [Dotazioni/Interventi/Esercitazioni/Specializzazioni](dies.md)

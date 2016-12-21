@@ -18,15 +18,15 @@ I report sono forniti in formato sorgente e modificabili direttamente dall'utent
 [Anagrafica Soci](ana.md)
 
 ### Dotazioni/Interventi/Esercitazioni/Specializzazioni
-[[dies.md]]
+[Dotazioni/Interventi/Esercitazioni/Specializzazioni](dies.md)
 
 ### Periodi e quote soci (in fase di sviluppo)
 
 ### Reportistica
-[[report.md]]
+[Reportistica](report.md)
 
 ### Eventi
-[[evento.md]]
+[Eventi](evento.md)
 
 ### Utilità
 

@@ -23,10 +23,10 @@ I report sono forniti in formato sorgente e modificabili direttamente dall'utent
 ### Periodi e quote soci (in fase di sviluppo)
 
 ### Reportistica
-[Reportistica](report.md)
+[Reportistica](report)
 
 ### Eventi
-[Eventi](evento.md)
+[Eventi](evento)
 
 ### Utilità
 

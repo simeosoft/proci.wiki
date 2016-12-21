@@ -18,7 +18,7 @@ I report sono forniti in formato sorgente e modificabili direttamente dall'utent
 [Anagrafica Soci](ana)
 
 ### Dotazioni/Interventi/Esercitazioni/Specializzazioni
-[Dotazioni/Interventi/Esercitazioni/Specializzazioni](dies.md)
+[Dotazioni/Interventi/Esercitazioni/Specializzazioni](dies)
 
 ### Periodi e quote soci (in fase di sviluppo)
 

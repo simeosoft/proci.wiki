@@ -15,18 +15,18 @@ I report sono forniti in formato sorgente e modificabili direttamente dall'utent
 [[img/menu.png]]
 
 ### Anagrafica soci 
-[Anagrafica Soci](ana)
+[Anagrafica Soci](Anagrafica-soci)
 
 ### Dotazioni/Interventi/Esercitazioni/Specializzazioni
-[Dotazioni/Interventi/Esercitazioni/Specializzazioni](dies)
+[Dotazioni/Interventi/Esercitazioni/Specializzazioni](Caratteristiche-soci)
 
 ### Periodi e quote soci (in fase di sviluppo)
 
 ### Reportistica
-[Reportistica](report)
+[Reportistica](Reportistica)
 
 ### Eventi
-[Eventi](evento)
+[Eventi](Eventi)
 
 ### Utilità
 

@@ -4,7 +4,7 @@ Visualizzazione soci con albero e elenco soci
 
 [[img/soci1.png]]
 
-Dati pricipali socio
+Dati principali socio
 
 [[img/soci2.png]]
 
